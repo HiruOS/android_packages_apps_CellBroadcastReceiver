@@ -28,7 +28,7 @@
     <application
         android:forceQueryable="true"
         android:defaultToDeviceProtectedStorage="true"
-        android:directBootAware="true">
+        android:directBootAware="true" android:icon="@mipmap/hiru_ic_launcher" tools:replace="android:icon">
       <provider
           android:name="LegacyCellBroadcastContentProvider"
           android:authorities="cellbroadcast-legacy"
